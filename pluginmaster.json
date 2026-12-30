@@ -5,13 +5,28 @@
     "Description": "LootView 的简体中文汉化版本",
     "InternalName": "LootView",
     "AssemblyVersion": "1.6.9.0",
-    "RepoUrl": "https://github.com//weirdo035/LootView-CN",
+    "RepoUrl": "https://github.com/weirdo035/LootView-CN",
     "ApplicableVersion": "any",
     "DalamudApiLevel": 15,
     "Punchline": "实时战利品追踪器（简体中文）",
     "IsHide": false,
     "DownloadLinkInstall": "https://github.com/weirdo035/LootView-CN/raw/refs/heads/main/bin/Release/LootView/latest.zip",
     "DownloadLinkUpdate": "https://github.com/weirdo035/LootView-CN/raw/refs/heads/main/bin/Release/LootView/latest.zip",
+    "LastUpdate": "1700000000"
+  },
+  {
+    "Author": "weirdo035",
+    "Name": "TitleEdit 汉化版",
+    "Description": "TitleEdit 的简体中文汉化版本",
+    "InternalName": "TitleEdit",
+    "AssemblyVersion": "3.1.1.1",
+    "RepoUrl": "https://github.com/weirdo035/TitleEdit-cn",
+    "ApplicableVersion": "any",
+    "DalamudApiLevel": 15,
+    "Punchline": "登录角色界面编辑工具（简体中文）",
+    "IsHide": false,
+    "DownloadLinkInstall": "https://github.com/weirdo035/TitleEdit-cn/raw/refs/heads/main/TitleEdit.zip",
+    "DownloadLinkUpdate": "https://github.com/weirdo035/TitleEdit-cn/raw/refs/heads/main/TitleEdit.zip",
     "LastUpdate": "1700000000"
   }
 ]
